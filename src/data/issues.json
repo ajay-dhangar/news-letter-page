@@ -1,0 +1,116 @@
+[
+  {
+    "id": "1",
+    "title": "React 19 is Here: What Every Developer Needs to Know",
+    "date": "2024-12-15",
+    "excerpt": "Deep dive into React 19's groundbreaking features including automatic batching, concurrent rendering improvements, and the new use() hook that will change how we handle async data.",
+    "tags": ["Web Dev", "Tutorials", "React"],
+    "slug": "react-19-developer-guide",
+    "readTime": "4 min read",
+    "author": {
+      "name": "Ajay Dhangar",
+      "avatar": "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=1",
+      "bio": "Senior Frontend Developer and React enthusiast with 8+ years of experience building scalable web applications."
+    },
+    "stats": {
+      "views": 12500,
+      "likes": 342,
+      "comments": 28
+    }
+  },
+  {
+    "id": "2", 
+    "title": "AI-Powered Code Review: Tools That Actually Work",
+    "date": "2024-12-08",
+    "excerpt": "We tested 12 AI code review tools over 3 months. Here are the 4 that caught real bugs, improved code quality, and didn't slow down our team's workflow.",
+    "tags": ["AI", "Tools", "Career"],
+    "slug": "ai-code-review-tools-2024",
+    "readTime": "6 min read",
+    "author": {
+      "name": "Sarah Chen",
+      "avatar": "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=1",
+      "bio": "DevOps Engineer and AI tools researcher, helping teams improve code quality through automation."
+    },
+    "stats": {
+      "views": 8900,
+      "likes": 256,
+      "comments": 19
+    }
+  },
+  {
+    "id": "3",
+    "title": "From Junior to Senior: The Skills Gap Nobody Talks About",
+    "date": "2024-12-01", 
+    "excerpt": "Technical skills get you hired, but these 7 soft skills determine who gets promoted. Real examples from 50+ developer career transitions.",
+    "tags": ["Career", "Web Dev"],
+    "slug": "junior-to-senior-developer-skills",
+    "readTime": "5 min read",
+    "author": {
+      "name": "Marcus Johnson",
+      "avatar": "https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=1",
+      "bio": "Engineering Manager with 12+ years experience, passionate about developer career growth and team leadership."
+    },
+    "stats": {
+      "views": 15200,
+      "likes": 478,
+      "comments": 35
+    }
+  },
+  {
+    "id": "4",
+    "title": "Building Lightning-Fast APIs with Bun and Hono",
+    "date": "2024-11-24",
+    "excerpt": "Bun + Hono delivers 3x faster API responses than Node + Express. Here's a complete guide to migrating your backend and the gotchas to watch for.",
+    "tags": ["Web Dev", "Tutorials", "Tools"],
+    "slug": "bun-hono-api-performance",
+    "readTime": "7 min read",
+    "author": {
+      "name": "Alex Rodriguez",
+      "avatar": "https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=1",
+      "bio": "Backend architect specializing in high-performance APIs and modern JavaScript runtimes."
+    },
+    "stats": {
+      "views": 9800,
+      "likes": 312,
+      "comments": 22
+    }
+  },
+  {
+    "id": "5",
+    "title": "The Developer's Guide to AI Prompt Engineering",
+    "date": "2024-11-17",
+    "excerpt": "Master the art of writing prompts that generate production-ready code. Techniques, templates, and real examples for ChatGPT, Claude, and GitHub Copilot.",
+    "tags": ["AI", "Tutorials", "Career"],
+    "slug": "ai-prompt-engineering-developers",
+    "readTime": "8 min read",
+    "author": {
+      "name": "Emily Watson",
+      "avatar": "https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=1",
+      "bio": "AI researcher and developer advocate, helping developers leverage AI tools for maximum productivity."
+    },
+    "stats": {
+      "views": 11400,
+      "likes": 389,
+      "comments": 31
+    }
+  },
+  {
+    "id": "6",
+    "title": "CSS Container Queries: The Layout Revolution",
+    "date": "2024-11-10",
+    "excerpt": "Container queries are finally here and they're changing everything. Learn how to build truly responsive components that adapt to their container, not the viewport.",
+    "tags": ["Web Dev", "Tutorials"],
+    "slug": "css-container-queries-guide",
+    "readTime": "5 min read",
+    "author": {
+      "name": "David Kim",
+      "avatar": "https://images.pexels.com/photos/1043471/pexels-photo-1043471.jpeg?auto=compress&cs=tinysrgb&w=150&h=150&dpr=1",
+      "bio": "CSS specialist and design systems architect, passionate about modern web layout techniques."
+    },
+    "stats": {
+      "views": 7600,
+      "likes": 234,
+      "comments": 16
+    }
+  }
+]
